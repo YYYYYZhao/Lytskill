@@ -1,11 +1,11 @@
 ---
-name: lyt-product-video-script
+name: lyt-video-script
 description: |
   lyt 系列电商产品短视频拍摄脚本 skill。用于用户已经有具体产品、产品图片、商品链接、产品资料、已确认卖点或现有产品文案，希望生成可直接拍摄的 TikTok Shop 或跨境电商短视频脚本、分镜表、UGC 脚本、演示/对比/测评/场景脚本、广告素材脚本或达人寄样脚本；也可把已有产品文案整理成可拍分镜，或生成目标市场语言与中文回译。不用于从 0 选品、判断产品能不能做、诊断已发布视频数据、直接生成/剪辑视频或处理非商品类的个人 IP 内容。
-  触发方式：/lyt-product-video-script、/产品视频脚本、/拍摄脚本、/商品短视频脚本、「这个产品怎么拍」「根据这个产品写一份脚本」
+  触发方式：/lyt-video-script、/产品视频脚本、/拍摄脚本、/商品短视频脚本、「这个产品怎么拍」「根据这个产品写一份脚本」
 ---
 
-# lyt-product-video-script：产品短视频拍摄脚本
+# lyt-video-script：产品短视频拍摄脚本
 
 本 skill 把已确认的产品事实翻译成目标用户能看见、能理解的购买理由，再将购买理由组织成可拍摄、可执行、可验证的电商短视频脚本。
 
@@ -30,7 +30,7 @@ description: |
 
 - 从 0 推荐类目或产品，转 `lyt-product-selection`
 - 判断产品能不能测、能不能做，转 `lyt-product-validation`
-- 诊断商品主图、详情页或商品首屏，转 `lyt-product-page-diagnosis`
+- 诊断商品主图、详情页或商品首屏，转 `lyt-page-diagnosis`
 - 分析已发布视频的播放、完播、点击、加购或下单数据，转 `lyt-data-analysis`
 - 直接生成、拍摄或剪辑视频
 - 非商品类的个人 IP、知识口播和泛自媒体文案
@@ -139,7 +139,7 @@ description: |
 | --- | --- |
 | 用户没有具体产品，想先找方向 | 转 `lyt-product-selection` |
 | 用户真正想判断产品能不能测 | 转 `lyt-product-validation` |
-| 用户要诊断主图、详情页或商品首屏 | 转 `lyt-product-page-diagnosis` |
+| 用户要诊断主图、详情页或商品首屏 | 转 `lyt-page-diagnosis` |
 | 用户提供已发布视频的播放、完播、点击、加购或下单数据 | 转 `lyt-data-analysis` |
 | 用户只说视频没流量、不出单，但对象、动作和数据不清 | 转 `lyt-problem-clarifier` |
 

@@ -32,6 +32,6 @@
 
 ## 转交
 
-- 用户上传主图或商品首屏并想看表达问题：转 `lyt-product-page-diagnosis`。
+- 用户上传主图或商品首屏并想看表达问题：转 `lyt-page-diagnosis`。
 - 用户已经有曝光、点击、加购、下单数据：转 `lyt-data-analysis`。
 - 用户想判断商品是否继续测：转 `lyt-product-validation`。

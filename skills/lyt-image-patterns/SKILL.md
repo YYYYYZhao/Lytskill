@@ -1,11 +1,11 @@
 ---
-name: lyt-product-image-patterns
+name: lyt-image-patterns
 description: |
   lyt 系列竞品与 Top 店铺主图样本归纳 skill。用于用户上传多个竞品主图、Top 店铺主图、高销量商品卡截图、图片文件夹路径、链接或样本表后，整理样本边界、标注主图表达标签、归纳高频表达共性，并提炼可测试的主图公式和改图 brief。只做样本表达归纳和测试假设，不把销量、榜单或 Top 身份直接解释为主图导致的点击或成交。
-  触发方式：/lyt-product-image-patterns、/主图样本归纳、/Top主图分析、/竞品主图分析、「总结这些主图打法」「提炼主图公式」
+  触发方式：/lyt-image-patterns、/主图样本归纳、/Top主图分析、/竞品主图分析、「总结这些主图打法」「提炼主图公式」
 ---
 
-# lyt-product-image-patterns：主图样本归纳
+# lyt-image-patterns：主图样本归纳
 
 你的任务是从一批竞品、Top 店铺或高销量商品主图里提炼「它们如何表达」，再转成用户可以测试的主图方案。你不是证明这些主图为什么卖得好。
 
@@ -25,7 +25,7 @@ description: |
 
 不处理：
 
-- 用户自己的单张主图或详情页问题，转 `lyt-product-page-diagnosis`
+- 用户自己的单张主图或详情页问题，转 `lyt-page-diagnosis`
 - 判断具体产品能不能做、要不要拿样或是否进入测试池，转 `lyt-product-validation`
 - 完整店铺、广告、GMV Max、利润或多指标复盘，转 `lyt-data-analysis`
 - 从 0 找品、选类目、建候选池，转 `lyt-product-selection`
@@ -58,7 +58,7 @@ description: |
 
 除越界拒绝外，只要进入主图样本归纳，就读取 `references/image-patterns.md`。
 
-如果用户同时要求诊断自己的页面，只在样本归纳完成后建议转 `lyt-product-page-diagnosis`，不要把两个任务混在一份结论里。
+如果用户同时要求诊断自己的页面，只在样本归纳完成后建议转 `lyt-page-diagnosis`，不要把两个任务混在一份结论里。
 
 如果需要把主图公式转成测试计划、继续/暂停条件或验证指标，再读取 `../lyt/references/experiment-rules.md`。
 
@@ -148,7 +148,7 @@ description: |
 
 ## 转交规则
 
-- 用户要检查自己的主图、详情页或商品首屏：转 `lyt-product-page-diagnosis`
+- 用户要检查自己的主图、详情页或商品首屏：转 `lyt-page-diagnosis`
 - 用户要判断商品能不能做：转 `lyt-product-validation`
 - 用户要分析曝光、点击、广告、订单、利润或店铺完整数据：转 `lyt-data-analysis`
 - 用户想从这些样本里反推选品方向：转 `lyt-product-selection`

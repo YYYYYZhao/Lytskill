@@ -4,28 +4,29 @@
     "name": "YYYYYZhao"
   },
   "metadata": {
-    "description": "Lytskill：TikTok Shop 和跨境电商主路由、从 0 选品、已有产品验证、商品页诊断、主图样本归纳、图片提示词反推与产品替换、产品短视频拍摄脚本、问题追问、流量逻辑、数据分析、连续学习与知识检验 Agent skills",
-    "version": "1.9.0"
+    "description": "Lytskill：TikTok Shop 和跨境电商主路由、从 0 选品、已有产品验证、商品页诊断、详情页生成、主图样本归纳、图片提示词反推与产品替换、产品短视频拍摄脚本、问题追问、流量逻辑、数据分析、连续学习与知识检验 Agent skills",
+    "version": "2.0.0"
   },
   "plugins": [
     {
       "name": "lyt",
-      "description": "Lytskill 工具包。包含主路由、从 0 选品、已有产品验证、商品页诊断、主图样本归纳、图片提示词反推与产品替换、产品短视频拍摄脚本、问题追问、流量逻辑、电商数据分析、连续学习和知识检验 12 个 skill。",
+      "description": "Lytskill 工具包。包含主路由、从 0 选品、已有产品验证、商品页诊断、详情页生成、主图样本归纳、图片提示词反推与产品替换、产品短视频拍摄脚本、问题追问、流量逻辑、电商数据分析、连续学习和知识检验 13 个 Skill。",
       "source": "./",
       "strict": false,
-      "version": "1.9.0",
+      "version": "2.0.0",
       "category": "ecommerce",
-      "keywords": ["tiktok-shop", "ecommerce", "router", "question-clarifier", "traffic-logic", "product-selection", "product-validation", "product-page", "main-image", "image-patterns", "image-to-prompt", "product-replacement", "product-video", "video-script", "shot-list", "data-analysis", "learning", "knowledge-check", "chinese"],
+      "keywords": ["tiktok-shop", "ecommerce", "router", "question-clarifier", "traffic-logic", "product-selection", "product-validation", "product-page", "detail-page", "slogan", "main-image", "image-patterns", "image-prompt", "product-replacement", "product-video", "video-script", "shot-list", "data-analysis", "learning", "knowledge-check", "chinese"],
       "skills": [
         "./skills/lyt",
         "./skills/lyt-problem-clarifier",
         "./skills/lyt-traffic-logic",
         "./skills/lyt-product-selection",
         "./skills/lyt-product-validation",
-        "./skills/lyt-product-page-diagnosis",
-        "./skills/lyt-product-image-patterns",
-        "./skills/lyt-image-to-prompt",
-        "./skills/lyt-product-video-script",
+        "./skills/lyt-page-diagnosis",
+        "./skills/lyt-detail-page",
+        "./skills/lyt-image-patterns",
+        "./skills/lyt-image-prompt",
+        "./skills/lyt-video-script",
         "./skills/lyt-data-analysis",
         "./skills/lyt-learning",
         "./skills/lyt-knowledge-check"

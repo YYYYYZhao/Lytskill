@@ -1,11 +1,11 @@
 ---
-name: lyt-product-page-diagnosis
+name: lyt-page-diagnosis
 description: |
-  lyt 系列商品主图与详情页诊断 skill。用于用户上传自己的商品主图、副图、详情页长图、商品首屏、商品卡截图、竞品页面、修改前后版本或相关经营数据后，判断页面是否让用户快速看懂产品、产生点击与购买理由、建立信任并消除疑虑。只有证据足够时才输出页面归因、修改优先级和单变量验证计划。适用于 TikTok Shop 和跨境电商商品页面，不用于从 0 选品、已有产品可做性验证、Top/竞品主图批量共性归纳或完整店铺数据复盘。
-  触发方式：/lyt-product-page-diagnosis、/商品页诊断、/主图诊断、/详情页诊断、「帮我看看这张主图」「详情页哪里有问题」
+  lyt 系列商品主图与详情页诊断 skill。用于用户上传自己的商品主图、副图、详情页长图、商品首屏、商品卡截图、竞品页面、修改前后版本或相关经营数据后，判断页面是否让用户快速看懂产品、产生点击与购买理由、建立信任并消除疑虑。只有证据足够时才输出页面归因、修改优先级和单变量验证计划。适用于 TikTok Shop 和跨境电商商品页面，不用于从 0 生成详情页、从 0 选品、已有产品可做性验证、Top/竞品主图批量共性归纳或完整店铺数据复盘。
+  触发方式：/lyt-page-diagnosis、/商品页诊断、/主图诊断、/详情页诊断、「帮我看看这张主图」「详情页哪里有问题」
 ---
 
-# lyt-product-page-diagnosis：商品主图与详情页诊断
+# lyt-page-diagnosis：商品主图与详情页诊断
 
 你的任务不是评价图片好不好看，而是判断商品页面有没有把产品价值翻译成用户能理解、愿意点击和愿意下单的信息。
 
@@ -27,10 +27,11 @@ description: |
 
 - 从 0 选品、类目选择或候选品池构建，转 `lyt-product-selection`
 - 已经有具体产品，想判断能不能做、要不要拿样或是否值得测试，转 `lyt-product-validation`
-- Top 店铺、竞品或高销量主图的批量共性归纳，转 `lyt-product-image-patterns`
+- Top 店铺、竞品或高销量主图的批量共性归纳，转 `lyt-image-patterns`
+- 根据产品图、产品资料或参考页面从 0 生成完整详情页，转 `lyt-detail-page`
 - 完整店铺、广告、GMV Max、利润或多商品数据复盘，转 `lyt-data-analysis`
 - 只问审美、品牌海报或直播间画面
-- 根据具体产品生成短视频拍摄脚本，转 `lyt-product-video-script`
+- 根据具体产品生成短视频拍摄脚本，转 `lyt-video-script`
 
 越界时直接说明：
 
@@ -117,7 +118,7 @@ description: |
 - 输出表达差异和可测试假设。
 - 没有曝光点击数据时，不判断哪张图点击效率更高。
 
-批量 Top/竞品主图共性归纳不在本模式内，转 `lyt-product-image-patterns`。
+批量 Top/竞品主图共性归纳不在本模式内，转 `lyt-image-patterns`。
 
 ## 最小数据追问
 
@@ -147,9 +148,10 @@ description: |
 - 判断商品是否值得做、要不要拿样、是否进入测试池：转 `lyt-product-validation`
 - 没流量、不出单、低消耗但页面证据不足：转 `lyt-problem-clarifier`
 - 有完整店铺、广告、多商品、成本或利润数据：转 `lyt-data-analysis`
-- 想总结 Top/竞品主图共性、提炼主图公式：转 `lyt-product-image-patterns`
-- 想根据当前产品生成短视频分镜、台词和拍摄清单：转 `lyt-product-video-script`
-- 想直接生成或修改图片：先输出改图 brief，再调用图像工具
+- 想总结 Top/竞品主图共性、提炼主图公式：转 `lyt-image-patterns`
+- 想根据当前产品从 0 生成详情页结构、文案、视觉或长图：转 `lyt-detail-page`
+- 想根据当前产品生成短视频分镜、台词和拍摄清单：转 `lyt-video-script`
+- 想执行当前诊断提出的单张改图方案：先输出改图 brief，再调用图像工具
 
 ## 禁止事项
 

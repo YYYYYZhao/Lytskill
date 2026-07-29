@@ -159,7 +159,7 @@ description: |
 
 | 触发条件 | 下一步 |
 | --- | --- |
-| 用户已经有具体产品，且目标是生成短视频拍摄脚本 | 转入 `lyt-product-video-script` |
+| 用户已经有具体产品，且目标是生成短视频拍摄脚本 | 转入 `lyt-video-script` |
 | 用户拿出了具体产品、商品截图、1688/竞品链接或供应链资料 | 转入 `lyt-product-validation` |
 | 用户有多个候选品或候选品表格，要筛选排序 | 转入 `lyt-product-validation` |
 | 用户给出曝光、点击、加购、下单等测试数据 | 转入 `lyt-data-analysis` |
