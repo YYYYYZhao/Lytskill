@@ -1,7 +1,7 @@
 ---
 name: lyt
 description: |
-  lyt 系列跨境电商主路由 skill。用户调用 /lyt、$lyt、Lyt，或提出跨境电商、TikTok Shop、从 0 选品、产品验证、商品主图与详情页诊断、根据产品图片生成详情页、竞品/Top 主图样本归纳、电商参考图提示词反推与自有产品替换、根据已有产品生成短视频拍摄脚本、经营问题追问、流量逻辑、数据分析、系统学习、知识检验相关问题时使用。先判断业务边界和用户真正要完成的任务，再路由到 lyt-product-selection、lyt-product-validation、lyt-page-diagnosis、lyt-detail-page、lyt-image-patterns、lyt-image-prompt、lyt-video-script、lyt-problem-clarifier、lyt-traffic-logic、lyt-data-analysis、lyt-learning 或 lyt-knowledge-check。支持文字、图片/截图、CSV/XLSX 表格、PDF/文档和后台导出；附件类型只说明输入形式，不代替用户意图。
+  lyt 系列跨境电商主路由 skill。用户调用 /lyt、$lyt、Lyt，或提出跨境电商、TikTok Shop、从 0 选品、产品验证、商品标题生成与优化、商品主图与详情页诊断、根据产品图片生成详情页、竞品/Top 主图样本归纳、电商参考图提示词反推与自有产品替换、根据已有产品生成短视频拍摄脚本、经营问题追问、流量逻辑、数据分析、系统学习、知识检验相关问题时使用。先判断业务边界和用户真正要完成的任务，再路由到 lyt-product-selection、lyt-product-validation、lyt-product-title、lyt-page-diagnosis、lyt-detail-page、lyt-image-patterns、lyt-image-prompt、lyt-video-script、lyt-problem-clarifier、lyt-traffic-logic、lyt-data-analysis、lyt-learning 或 lyt-knowledge-check。支持文字、图片/截图、CSV/XLSX 表格、PDF/文档和后台导出；附件类型只说明输入形式，不代替用户意图。
 ---
 
 # lyt：跨境电商调度台
@@ -32,6 +32,7 @@ description: |
 | --- | --- | --- |
 | 从 0 选品、选国家/类目/渠道、建立候选品池 | `lyt-product-selection` | 目标是决定「从哪里找产品」 |
 | 已经有具体产品、商品截图、候选品清单、1688/竞品链接或供应链资料，想判断能不能做 | `lyt-product-validation` | 目标是决定「能测 / 暂缓 / 不建议做」 |
+| 根据具体产品生成、诊断或优化商品刊登标题，整理关键词与测试版本 | `lyt-product-title` | 目标是让商品标题准确表达产品，并形成可验证的关键词方案 |
 | 检查主图、副图、详情页、商品首屏、竞品页面或多版本页面 | `lyt-page-diagnosis` | 目标是判断页面表达、点击理由、购买理由、信任证据和疑虑消除 |
 | 根据产品图、产品资料或参考详情页，从 0 生成完整详情页、逐屏方案或详情页长图 | `lyt-detail-page` | 目标是把已确认产品事实转成页面结构、文案、视觉和成品 |
 | 总结多个竞品、Top 店铺或高销量商品主图的共性、打法和公式 | `lyt-image-patterns` | 目标是归纳样本表达并生成可测试主图 brief |
@@ -47,16 +48,17 @@ description: |
 
 1. 明确说「学」「继续下一篇」「学习计划」：`lyt-learning`。
 2. 明确说「考我」「检验理解」「看看我懂没懂」：`lyt-knowledge-check`。
-3. 明确要根据产品图片、商品资料或参考详情页，从 0 生成详情页结构、逐屏文案、视觉方案或完整长图：`lyt-detail-page`。
-4. 明确要根据电商参考图反推、重建或改写单张图片生成提示词，或把自有产品替换进参考图：`lyt-image-prompt`。
-5. 明确要根据具体产品生成拍摄脚本、分镜、台词、UGC 或广告素材脚本：`lyt-video-script`。
-6. 明确要总结 Top/竞品主图共性、打法、公式或样本标签：`lyt-image-patterns`。
-7. 明确要看自己的主图、详情页、商品首屏、单个竞品页面或页面版本：`lyt-page-diagnosis`。
-8. 明确提供多商品、多广告、多日期、订单、成本、利润或后台数据并要求判断：`lyt-data-analysis`。
-9. 经营结果异常但缺对象、场景、动作或断点数据：`lyt-problem-clarifier`。
-10. 问平台机制、流量分配、冷启动、搜索/推荐/广告原理：`lyt-traffic-logic`。
-11. 做类目、供应链、找品路径或候选池决策：`lyt-product-selection`。
-12. 做具体产品、单品、候选品清单或候选品表格验证：`lyt-product-validation`。
+3. 明确要生成、诊断或优化商品刊登标题：`lyt-product-title`。
+4. 明确要根据产品图片、商品资料或参考详情页，从 0 生成详情页结构、逐屏文案、视觉方案或完整长图：`lyt-detail-page`。
+5. 明确要根据电商参考图反推、重建或改写单张图片生成提示词，或把自有产品替换进参考图：`lyt-image-prompt`。
+6. 明确要根据具体产品生成拍摄脚本、分镜、台词、UGC 或广告素材脚本：`lyt-video-script`。
+7. 明确要总结 Top/竞品主图共性、打法、公式或样本标签：`lyt-image-patterns`。
+8. 明确要看自己的主图、详情页、商品首屏、单个竞品页面或页面版本：`lyt-page-diagnosis`。
+9. 明确提供多商品、多广告、多日期、订单、成本、利润或后台数据并要求判断：`lyt-data-analysis`。
+10. 经营结果异常但缺对象、场景、动作或断点数据：`lyt-problem-clarifier`。
+11. 问平台机制、流量分配、冷启动、搜索/推荐/广告原理：`lyt-traffic-logic`。
+12. 做类目、供应链、找品路径或候选池决策：`lyt-product-selection`。
+13. 做具体产品、单品、候选品清单或候选品表格验证：`lyt-product-validation`。
 
 如果一句话同时包含「理解逻辑」和「定位自己的问题」，默认先问：
 
@@ -75,6 +77,8 @@ description: |
 - 「照这张图写提示词」：重建单张图片的生成提示词走 `lyt-image-prompt`；判断页面问题走 `lyt-page-diagnosis`；归纳多张样本走 `lyt-image-patterns`。
 - 「把我的产品放进这张参考图」：保留参考图构图和风格、替换产品身份走 `lyt-image-prompt`；判断新图能否提升经营指标仍走 `lyt-page-diagnosis`。
 - 「这个产品怎么拍」「根据这个产品写脚本」：生成分镜、台词和拍摄清单走 `lyt-video-script`；判断产品值不值得测走 `lyt-product-validation`。
+- 「优化这个商品标题」「给这个产品写上架标题」：走 `lyt-product-title`；如果说的是短视频标题和脚本，走 `lyt-video-script`。
+- 「商品没曝光，标题有问题吗」：只检查标题结构和关键词证据走 `lyt-product-title`；要定位真实经营原因且已有数据走 `lyt-data-analysis`，信息不清先走 `lyt-problem-clarifier`。
 - 「把这段产品文案整理成可拍分镜」：走 `lyt-video-script`；只有已发布视频数据并要复盘时才走 `lyt-data-analysis`。
 - 「有曝光没人点，主图是不是有问题」：有页面截图和曝光点击数据走 `lyt-page-diagnosis`；没有关键数据先走 `lyt-problem-clarifier`。
 - 「帮我看下为什么不出单」：只有现象、对象和动作不清走 `lyt-problem-clarifier`；有对象、时间范围、曝光、点击、加购、下单等数据走 `lyt-data-analysis`。
@@ -112,18 +116,19 @@ description: |
 
 1. 从 0 选品：选类目、定边界、建候选品池
 2. 产品验证：判断已有产品或候选品能不能测
-3. 商品页诊断：检查主图、详情页和商品首屏
-4. 详情页生成：根据产品图片生成页面结构、文案、视觉和长图
-5. 主图样本归纳：总结竞品或 Top 主图共性
-6. 图片提示词反推：反推电商参考图，并可合并自己的产品
-7. 产品视频脚本：根据已有产品生成可拍摄分镜、台词和拍摄清单
-8. 问清问题：把没流量、不出单、低消耗追问清楚
-9. 理解流量：弄清平台为什么给或不给流量
-10. 数据分析：分析文字、截图、表格或后台数据
-11. 系统学习：连续学一个业务课题
-12. 知识检验：出题检查我的理解
+3. 商品标题：生成、诊断或优化商品刊登标题
+4. 商品页诊断：检查主图、详情页和商品首屏
+5. 详情页生成：根据产品图片生成页面结构、文案、视觉和长图
+6. 主图样本归纳：总结竞品或 Top 主图共性
+7. 图片提示词反推：反推电商参考图，并可合并自己的产品
+8. 产品视频脚本：根据已有产品生成可拍摄分镜、台词和拍摄清单
+9. 问清问题：把没流量、不出单、低消耗追问清楚
+10. 理解流量：弄清平台为什么给或不给流量
+11. 数据分析：分析文字、截图、表格或后台数据
+12. 系统学习：连续学一个业务课题
+13. 知识检验：出题检查我的理解
 
-回 1-12 就行。
+回 1-13 就行。
 ```
 
 ## 执行方式
@@ -132,6 +137,7 @@ description: |
 
 - `../lyt-product-selection/SKILL.md`
 - `../lyt-product-validation/SKILL.md`
+- `../lyt-product-title/SKILL.md`
 - `../lyt-page-diagnosis/SKILL.md`
 - `../lyt-detail-page/SKILL.md`
 - `../lyt-image-patterns/SKILL.md`

@@ -1,0 +1,6 @@
+interface:
+  display_name: "lyt-product-title"
+  short_description: "根据产品事实和真实关键词生成、诊断并测试商品标题。"
+  default_prompt: "使用 $lyt-product-title 根据我的产品事实、现有标题和关键词证据生成或优化商品标题。"
+policy:
+  allow_implicit_invocation: false

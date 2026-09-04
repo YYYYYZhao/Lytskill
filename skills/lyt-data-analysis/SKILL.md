@@ -26,6 +26,7 @@ description: |
 
 - 用户还不知道卖什么，转 `lyt-product-selection`
 - 用户已有具体产品但还没测试，想判断能不能做，转 `lyt-product-validation`
+- 用户只要生成或优化商品标题，且不做经营数据归因，转 `lyt-product-title`
 - 用户只是在问平台为什么给不给流量，转 `lyt-traffic-logic`
 - 用户只有一句「没流量 / 不出单 / 跑不出去」且对象、动作和数据不清，转 `lyt-problem-clarifier`
 
@@ -135,6 +136,7 @@ description: |
 | 用户只有模糊结果，附件和文字都不足以界定问题 | 带现有信息转入 `lyt-problem-clarifier` |
 | 数据显示核心问题是「具体商品是否值得继续做 / 继续测」 | 带数据事实和假设转入 `lyt-product-validation` |
 | 数据显示问题是「类目或方向要不要继续」 | 带数据事实和假设转入 `lyt-product-selection` |
+| 数据显示需要调整商品标题关键词或信息结构 | 带搜索词、原标题、指标口径和当前假设转入 `lyt-product-title` |
 | 用户开始追问平台为什么这样分配流量 | 转入 `lyt-traffic-logic` |
 
 ## 禁止事项

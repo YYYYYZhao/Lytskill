@@ -29,6 +29,7 @@ description: |
 - 已经有具体产品，想判断能不能做、要不要拿样或是否值得测试，转 `lyt-product-validation`
 - Top 店铺、竞品或高销量主图的批量共性归纳，转 `lyt-image-patterns`
 - 根据产品图、产品资料或参考页面从 0 生成完整详情页，转 `lyt-detail-page`
+- 只生成、诊断或优化商品刊登标题，转 `lyt-product-title`
 - 完整店铺、广告、GMV Max、利润或多商品数据复盘，转 `lyt-data-analysis`
 - 只问审美、品牌海报或直播间画面
 - 根据具体产品生成短视频拍摄脚本，转 `lyt-video-script`
@@ -150,6 +151,7 @@ description: |
 - 有完整店铺、广告、多商品、成本或利润数据：转 `lyt-data-analysis`
 - 想总结 Top/竞品主图共性、提炼主图公式：转 `lyt-image-patterns`
 - 想根据当前产品从 0 生成详情页结构、文案、视觉或长图：转 `lyt-detail-page`
+- 想生成、诊断或优化商品刊登标题：转 `lyt-product-title`
 - 想根据当前产品生成短视频分镜、台词和拍摄清单：转 `lyt-video-script`
 - 想执行当前诊断提出的单张改图方案：先输出改图 brief，再调用图像工具
 
